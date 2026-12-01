@@ -1,3 +1,4 @@
+import { supabase } from './supabaseclient.js';
 import React, { useState, useEffect, useMemo } from 'react';
 import {
   Building2,
@@ -141,8 +142,8 @@ const getInitialSampleClients = () => {
     }
   ];
 };
-
-export default function App() {
+export default function App(){
+// Función autoejecutable para probar la conexión inmediatamente
   // --- ESTADOS PRINCIPALES ---
   const [bcvRates, setBcvRates] = useState(() => {
     const saved = localStorage.getItem('infante_bcv_rates');
